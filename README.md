@@ -1,16 +1,52 @@
-## Hi there 👋
+# Sovvern
 
-<!--
-**sovvern/sovvern** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer · Full-Stack Development · Product Builder
 
-Here are some ideas to get you started:
+I build and ship real-world software — from mobile applications to backend systems and web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working with **C#, ASP.NET Core, React Native, JavaScript, and PostgreSQL.**
+
+---
+
+### About Me
+
+- Building practical software and turning ideas into real products.
+- Interested in backend engineering, mobile development, and full-stack systems.
+- Focused on writing clean, maintainable code and continuously improving my skills.
+- Based in Jordan 🇯🇴
+
+### Tech Stack
+
+**Languages**
+`C#` `JavaScript` `PHP` `HTML` `CSS` `SQL`
+
+**Backend**
+`ASP.NET Core` `REST APIs` `Entity Framework Core` `PostgreSQL`
+
+**Frontend & Mobile**
+`React` `React Native` `Expo`
+
+**Tools & Platforms**
+`Git` `GitHub` `Supabase` `Firebase` `Vercel`
+
+### Featured Projects
+
+**LastLight: Manhunt**
+A real-world multiplayer GPS-based Hunters vs. Runners game. Built with React Native, Expo, ASP.NET Core, PostgreSQL, and SignalR.
+
+**Nemah**
+A marketplace connecting customers with home kitchens in Jordan. Built with a focus on mobile experiences, Arabic RTL support, and practical local commerce.
+
+### Currently
+
+- Improving my backend engineering skills.
+- Building and maintaining real-world applications.
+- Exploring better software architecture and development practices.
+
+---
+
+### Get in Touch
+
+Open to interesting projects and collaborations.
+
+**GitHub:** [@sovvern](https://github.com/sovvern)
