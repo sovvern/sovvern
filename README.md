@@ -31,9 +31,6 @@ Currently working with **C#, ASP.NET Core, React Native, JavaScript, and Postgre
 
 ### Featured Projects
 
-**LastLight: Manhunt**
-A real-world multiplayer GPS-based Hunters vs. Runners game. Built with React Native, Expo, ASP.NET Core, PostgreSQL, and SignalR.
-
 **Nemah**
 A marketplace connecting customers with home kitchens in Jordan. Built with a focus on mobile experiences, Arabic RTL support, and practical local commerce.
 
